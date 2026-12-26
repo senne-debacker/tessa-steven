@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tessa en Steven samen 100: save the date</title>
+<meta name="description" content="Tessa en Steven worden 50. Hou zaterdag 26 juni 2027 vrij.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f5d3ca">
+<meta property="og:title" content="Tessa en Steven samen 100">
+<meta property="og:description" content="Save the date: zaterdag 26 juni 2027">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://senne-debacker.github.io/tessa-steven/">
+<meta property="og:image" content="https://senne-debacker.github.io/tessa-steven/voorbeeld.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="100, Tessa en Steven, zaterdag 26 juni 2027">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23cf3a2b'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Yeseva+One&display=swap" rel="stylesheet">
+<style>
+:root{--grond:#f5d3ca;--blad:#efc1b6;--blad2:#eab3a6;--inkt:#143f38;--bloem:#cf3a2b;--hart:#f3b23c}
+*{box-sizing:border-box;margin:0}
+html{background:var(--grond)}
+body{color:var(--inkt);font:400 1.0625rem/1.5 Figtree,system-ui,sans-serif;position:relative;min-height:100vh;min-height:100svh;overflow-x:hidden;display:grid;place-items:center;padding:max(2rem,env(safe-area-inset-top)) 1.25rem max(2rem,env(safe-area-inset-bottom))}
+.groen{position:fixed;inset:0;overflow:hidden;pointer-events:none}
+.groen svg{position:absolute;overflow:visible;width:1px;height:1px}
+.groen g{animation:wieg 9s ease-in-out infinite alternate}
+.groen svg:nth-child(even) g{animation-duration:12s;animation-delay:-5s}
+@keyframes wieg{from{transform:rotate(-1.6deg)}to{transform:rotate(1.8deg)}}
+main{position:relative;width:100%;max-width:40rem;text-align:center}
+.save{font-weight:600;font-size:1.25rem}
+h1{font:400 clamp(9.5rem,46vw,19rem)/.95 "Yeseva One",Georgia,serif;position:relative;height:1em;margin:.06em 0 .04em;cursor:pointer;-webkit-tap-highlight-color:transparent}
+h1 span{position:absolute;inset:0;display:block;white-space:nowrap}
+.vijf{opacity:0;font-size:.72em;line-height:1.32}
+.honderd{color:var(--bloem)}
+.speel .links{animation:links 2.5s both}
+.speel .rechts{animation:rechts 2.5s both}
+.speel .honderd{animation:samen .8s 2.3s cubic-bezier(.2,1.5,.4,1) both}
+@keyframes links{0%{opacity:0;transform:translateX(-60%)}25%,70%{opacity:1;transform:translateX(-27%);animation-timing-function:cubic-bezier(.6,0,.9,.5)}96%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes rechts{0%{opacity:0;transform:translateX(60%)}25%,70%{opacity:1;transform:translateX(27%);animation-timing-function:cubic-bezier(.6,0,.9,.5)}96%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes samen{from{opacity:0;transform:scale(.8)}30%{opacity:1}to{opacity:1;transform:none}}
+.zin{font-size:1.25rem}
+.datum{font:400 clamp(2.1rem,9.6vw,3.6rem)/1.1 "Yeseva One",Georgia,serif;margin-top:1.6rem;text-wrap:balance}
+.nog{margin-top:.5rem;min-height:1.5em}
+.nog b{font-weight:600;font-variant-numeric:tabular-nums}
+address{font-style:normal;margin-top:1.6rem}
+address b{font-weight:600;display:block}
+.knoppen{display:flex;flex-wrap:wrap;gap:.75rem;justify-content:center;margin-top:1.8rem}
+.knop{font:600 1rem/1.2 Figtree,system-ui,sans-serif;color:var(--inkt);background:none;border:2px solid var(--inkt);border-radius:99px;padding:.85rem 1.4rem;text-decoration:none;cursor:pointer;list-style:none;display:block}
+.knop.vol{background:var(--inkt);color:#fff}
+.knop:hover{background:#0b2c27;border-color:#0b2c27;color:#fff}
+:focus-visible{outline:3px solid var(--bloem);outline-offset:3px;border-radius:12px}
+.keuze{flex-basis:100%;display:flex;flex-wrap:wrap;gap:.4rem 1.5rem;justify-content:center}
+.keuze[hidden]{display:none}
+.keuze a{color:inherit;font-weight:600;padding:.6rem 0;text-underline-offset:.25em}
+.later{margin-top:1.6rem}
+.blaadje{position:fixed;top:-40px;width:20px;pointer-events:none;animation:val linear both}
+@keyframes val{to{transform:translate(var(--dx),110vh) rotate(var(--r))}}
+@media (min-width:800px){.groen svg{scale:1.55}h1{font-size:min(19rem,34vh)}}
+@media (prefers-reduced-motion:reduce){*,.speel *{animation:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<path id="palm" d="M2 -61Q-29 -96 -88 -110Q-43 -76 2 -61ZM2 -61Q48 -70 99 -99Q37 -92 2 -61ZM3 -84Q-29 -125 -93 -145Q-45 -104 3 -84ZM3 -84Q54 -95 110 -128Q42 -119 3 -84ZM6 -106Q-27 -153 -93 -179Q-45 -132 6 -106ZM6 -106Q60 -120 120 -156Q47 -145 6 -106ZM8 -129Q-23 -180 -91 -212Q-44 -159 8 -129ZM8 -129Q66 -145 129 -183Q52 -170 8 -129ZM11 -151Q-18 -207 -85 -245Q-40 -186 11 -151ZM11 -151Q71 -169 136 -210Q56 -195 11 -151ZM15 -173Q-11 -232 -76 -275Q-36 -213 15 -173ZM15 -173Q76 -192 142 -235Q60 -219 15 -173ZM19 -195Q-3 -256 -65 -304Q-29 -238 19 -195ZM19 -195Q81 -215 146 -260Q64 -242 19 -195ZM24 -216Q6 -279 -52 -330Q-21 -263 24 -216ZM24 -216Q85 -238 149 -283Q68 -264 24 -216ZM29 -238Q15 -300 -37 -354Q-12 -286 29 -238ZM29 -238Q89 -259 151 -305Q72 -285 29 -238ZM35 -259Q26 -320 -20 -375Q-2 -308 35 -259ZM35 -259Q92 -280 151 -325Q75 -305 35 -259ZM41 -280Q36 -338 -3 -393Q9 -328 41 -280ZM41 -280Q96 -301 151 -345Q79 -324 41 -280ZM48 -300Q47 -355 15 -409Q21 -348 48 -300ZM48 -300Q99 -321 149 -362Q82 -343 48 -300ZM55 -321Q58 -370 33 -421Q33 -365 55 -321ZM55 -321Q101 -340 147 -378Q86 -360 55 -321ZM63 -341Q69 -385 50 -431Q46 -381 63 -341ZM63 -341Q104 -358 143 -393Q90 -376 63 -341ZM72 -361Q80 -398 66 -438Q59 -396 72 -361ZM72 -361Q106 -375 139 -406Q93 -391 72 -361ZM81 -381Q89 -409 81 -442Q72 -409 81 -381ZM81 -381Q108 -392 134 -417Q97 -406 81 -381ZM90 -400Q99 -420 93 -444Q84 -421 90 -400ZM90 -400Q110 -408 128 -427Q101 -419 90 -400ZM-4 0Q-3 -220 90 -400Q3 -220 4 0Z"/>
+<path id="blad" d="M0 0C-10 -12 -27 -24 -25 -40C-24 -48 -16 -47 -12 -52C-7 -57 -3 -52 2 -55C8 -58 12 -51 17 -50C25 -48 27 -40 24 -33C20 -20 8 -12 0 0Z"/>
+<g id="hibiscus"><g fill="var(--bloem)" stroke="var(--grond)" stroke-width="1.5"><use href="#blad"/><use href="#blad" transform="rotate(72)"/><use href="#blad" transform="rotate(144)"/><use href="#blad" transform="rotate(216)"/><use href="#blad" transform="rotate(288)"/></g><path d="M0 0Q10 -14 27 -25" fill="none" stroke="var(--hart)" stroke-width="4" stroke-linecap="round"/><g fill="var(--hart)"><circle cx="28" cy="-26" r="3.6"/><circle cx="21" cy="-26" r="2.6"/><circle cx="27" cy="-18" r="2.6"/></g></g>
+</defs></svg>
+
+<div class="groen" aria-hidden="true">
+<svg style="left:-3%;top:-2%"><g><use href="#palm" fill="var(--blad)" transform="rotate(128) scale(.95)"/></g></svg>
+<svg style="left:-5%;top:6%"><g><use href="#palm" fill="var(--blad2)" transform="rotate(158) scale(-.7,.7)"/></g></svg>
+<svg style="left:103%;top:102%"><g><use href="#palm" fill="var(--blad)" transform="rotate(-52) scale(.95)"/></g></svg>
+<svg style="left:104%;top:92%"><g><use href="#palm" fill="var(--blad2)" transform="rotate(-22) scale(-.75,.75)"/></g></svg>
+<svg style="left:93%;top:95%"><g><use href="#hibiscus" transform="rotate(-20) scale(1.15)"/></g></svg>
+</div>
+
+<main>
+<p class="save">Save the date</p>
+<h1 id="cijfer" class="speel" aria-label="50 en 50, samen 100"><span class="vijf links" aria-hidden="true">50</span><span class="vijf rechts" aria-hidden="true">50</span><span class="honderd" aria-hidden="true">100</span></h1>
+<p class="zin">Tessa en Steven worden allebei 50.<br>Samen 100, en dat vieren we!</p>
+<p class="datum">zaterdag 26&nbsp;juni&nbsp;2027</p>
+<p class="nog" id="nog"></p>
+<address><b>Bij ons thuis</b>Brandstraat 13, 9255 Buggenhout</address>
+<div class="knoppen">
+<button class="knop vol" id="agenda" aria-expanded="false" aria-controls="keuze">Zet in agenda</button>
+<a class="knop" href="https://www.google.com/maps/dir/?api=1&amp;destination=Brandstraat+13%2C+9255+Buggenhout" target="_blank" rel="noopener">Route</a>
+<div class="keuze" id="keuze" hidden>
+<a href="feest.ics">iPhone of Outlook</a>
+<a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Feest%20Tessa%20en%20Steven%3A%20samen%20100&amp;dates=20270626/20270627&amp;location=Brandstraat%2013%2C%209255%20Buggenhout" target="_blank" rel="noopener">Google Agenda</a>
+</div>
+</div>
+<p class="later">De uitnodiging volgt later.</p>
+</main>
+
+<script>
+const nu=new Date();
+const dagen=Math.round((Date.UTC(2027,5,26)-Date.UTC(nu.getFullYear(),nu.getMonth(),nu.getDate()))/864e5);
+const nog=document.getElementById('nog');
+if(dagen>1)nog.innerHTML=`nog <b>${dagen}</b> dagen`;
+else if(dagen===1)nog.textContent='morgen is het zover!';
+else if(dagen===0)nog.textContent='vandaag is het zover!';
+
+const knop=document.getElementById('agenda'),keuze=document.getElementById('keuze');
+knop.onclick=()=>{keuze.hidden=!keuze.hidden;knop.setAttribute('aria-expanded',!keuze.hidden)};
+
+const cijfer=document.getElementById('cijfer');
+const stil=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let timer;
+function blaadjes(){
+  for(let i=0;i<22;i++){
+    const d=document.createElement('div');
+    d.className='blaadje';
+    d.style.cssText=`left:${Math.random()*100}%;width:${14+Math.random()*14}px;--dx:${Math.random()*160-80}px;--r:${Math.random()*900-450}deg;animation-duration:${4+Math.random()*4}s;animation-delay:${Math.random()*1.5}s`;
+    d.innerHTML=`<svg viewBox="-30 -60 60 62" aria-hidden="true"><use href="#blad" fill="${['#cf3a2b','#e8705c','#fff4ef'][i%3]}"/></svg>`;
+    d.onanimationend=()=>d.remove();
+    document.body.append(d);
+  }
+}
+function speel(){
+  if(stil)return;
+  clearTimeout(timer);
+  cijfer.classList.remove('speel');void cijfer.offsetWidth;cijfer.classList.add('speel');
+  timer=setTimeout(blaadjes,2400);
+}
+cijfer.onclick=speel;
+document.fonts.ready.then(speel);
+</script>
+</body>
+</html>
